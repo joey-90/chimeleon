@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Profile>
-  <Profile>Small, self-hosted tools by Joey90, starting with Chimeleon: a web page for changing the ring sound and idle screen on a UniFi G4 Doorbell Pro.</Profile>
+  <Profile>Small, self-hosted tools by Joey-90, starting with Chimeleon: a web page for changing the ring sound and idle screen on a UniFi G4 Doorbell Pro.</Profile>
   <WebPage>https://github.com/Joey90/chimeleon</WebPage>
   <Forum></Forum>
-  <Icon>https://raw.githubusercontent.com/Joey90/chimeleon/main/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Joey-90/chimeleon/main/icon.png</Icon>
 </Profile>
