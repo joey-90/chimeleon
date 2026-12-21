@@ -1,9 +1,9 @@
 name: Chimeleon
 version: "2.3.0"
 slug: doorbell_sounds
-image: ghcr.io/joey90/chimeleon
+image: ghcr.io/joey-90/chimeleon
 description: Change the ring sound on a UniFi G4 Doorbell Pro. Upload, trim, schedule by date, quieter at night.
-url: https://github.com/Joey90/chimeleon
+url: https://github.com/joey-90/chimeleon
 arch:
   - amd64
   - aarch64

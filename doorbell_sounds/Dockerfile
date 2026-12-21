@@ -1,5 +1,5 @@
 FROM alpine:3.20
-LABEL org.opencontainers.image.source="https://github.com/Joey90/chimeleon" \
+LABEL org.opencontainers.image.source="https://github.com/joey-90/chimeleon" \
       org.opencontainers.image.description="Chimeleon: change the ring sound and idle screen on a UniFi G4 Doorbell Pro" \
       org.opencontainers.image.licenses="GPL-3.0"
 # Core: Python, Flask, SSH, audio conversion, timezone data

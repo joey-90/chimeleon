@@ -99,7 +99,7 @@ The tests use a simulated doorbell, so they need no hardware.
 Chimeleon is free software under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, and anything you distribute based on it must stay under the same licence.
 
 ## Project
-Made by [Joey90](https://github.com/Joey90). Source, issues and releases: https://github.com/Joey90/chimeleon.
+Made by [joey-90](https://github.com/joey-90). Source, issues and releases: https://github.com/joey-90/chimeleon.
 Bug reports are easiest with the text from **Collect diagnostics** in the app.
 
 <!-- Support: add your Buy Me a Coffee link here once the page exists, e.g.

@@ -1,18 +1,18 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Chimeleon</Name>
-  <Repository>ghcr.io/joey90/chimeleon:latest</Repository>
-  <Registry>https://github.com/Joey90/chimeleon/pkgs/container/chimeleon</Registry>
+  <Repository>ghcr.io/joey-90/chimeleon:latest</Repository>
+  <Registry>https://github.com/joey-90/chimeleon/pkgs/container/chimeleon</Registry>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <License>GPL-3.0</License>
-  <Support>https://github.com/Joey90/chimeleon/issues</Support>
-  <Project>https://github.com/Joey90/chimeleon</Project>
+  <Support>https://github.com/joey-90/chimeleon/issues</Support>
+  <Project>https://github.com/joey-90/chimeleon</Project>
   <Overview>Chimeleon is a simple web page for changing the ring sound and the idle screen picture or GIF on a UniFi G4 Doorbell Pro. Upload and trim sounds, preview them, build presets, switch them by date (Halloween, Christmas), get quieter at night, and keep them applied if the doorbell reverts. Needs SSH switched on for the doorbell. Unofficial, not affiliated with Ubiquiti.</Overview>
   <Category>HomeAutomation: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8099]/</WebUI>
-  <Icon>https://raw.githubusercontent.com/Joey90/chimeleon/main/icon.png</Icon>
-  <TemplateURL>https://raw.githubusercontent.com/Joey90/chimeleon/main/templates/chimeleon.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/joey-90/chimeleon/main/icon.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/joey-90/chimeleon/main/templates/chimeleon.xml</TemplateURL>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <Config Name="Web port" Target="8099" Default="8099" Mode="tcp" Description="Port for the web page" Type="Port" Display="always" Required="true" Mask="false">8099</Config>
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/doorbell-sounds" Mode="rw" Description="Sounds, settings and backups" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/doorbell-sounds</Config>

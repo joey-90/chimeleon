@@ -1,7 +1,7 @@
 services:
   chimeleon:
     # Published image. To build from source instead, replace this line with:  build: ./doorbell_sounds
-    image: ghcr.io/joey90/chimeleon:latest
+    image: ghcr.io/joey-90/chimeleon:latest
     container_name: doorbell-sounds
     restart: unless-stopped
     ports:
