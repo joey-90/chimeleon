@@ -7,13 +7,12 @@ url: https://github.com/joey-90/chimeleon
 arch:
   - amd64
   - aarch64
-  - armv7
 init: false
 startup: application
 boot: auto
 ingress: true
 ingress_port: 8099
 panel_icon: mdi:bell-ring
-panel_title: Doorbell Sounds
+panel_title: Chimeleon
 options: {}
 schema: {}
