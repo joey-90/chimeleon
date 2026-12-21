@@ -1,0 +1,18 @@
+services:
+  chimeleon:
+    # Published image. To build from source instead, replace this line with:  build: ./doorbell_sounds
+    image: ghcr.io/joey90/chimeleon:latest
+    container_name: doorbell-sounds
+    restart: unless-stopped
+    ports:
+      - "8099:8099"
+    volumes:
+      - ./data:/data        # on Unraid use /mnt/user/appdata/doorbell-sounds
+    environment:
+      TZ: Europe/London     # your timezone, so schedules and quiet hours line up
+      # Optional. Everything can also be set on the web page:
+      # DOORBELL_HOST: 192.168.1.50
+      # DOORBELL_USER: ubnt
+      # DOORBELL_PASSWORD: your-recovery-code
+      # UI_PASSWORD: choose-a-password      # protects the web page
+      # API_TOKEN: choose-a-long-token      # protects /api/ (needed if UI_PASSWORD is set)
