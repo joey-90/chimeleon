@@ -102,8 +102,12 @@ Chimeleon is free software under the [GNU General Public License v3.0](LICENSE).
 Made by [joey-90](https://github.com/joey-90). Source, issues and releases: https://github.com/joey-90/chimeleon.
 Bug reports are easiest with the text from **Collect diagnostics** in the app.
 
-<!-- Support: add your Buy Me a Coffee link here once the page exists, e.g.
-If this saved you some time, you can [buy me a coffee](https://buymeacoffee.com/YOUR-NAME). -->
+## Support
+Chimeleon is free and made in spare time. If it saved you some effort, you can buy me a coffee. It is never expected.
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slot=joey90&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/joey90)
+
+Bug reports and ideas are welcome as [GitHub issues](https://github.com/joey-90/chimeleon/issues).
 
 ## Credits
 The method comes from community write-ups, in particular ChrisHansenTech ("Using SCP and SSH to Update UniFi Doorbell G4 Animations and Tones"),
